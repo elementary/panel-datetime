@@ -8,9 +8,10 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 19:21+0000\n"
-"PO-Revision-Date: 2024-08-07 18:16+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Arabic <https://l10n.elementary.io/projects/wingpanel/"
+"PO-Revision-Date: 2026-12-11 20:04+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
+"Language-Team: Arabic <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-datetime-extra/ar/>\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/datetime.metainfo.xml.in:11
 #, fuzzy
@@ -36,7 +37,7 @@ msgstr "elementary, Inc."
 
 #: data/datetime.metainfo.xml.in:35
 msgid "Minor updates:"
-msgstr ""
+msgstr "تحديثات طفيفة:"
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
 #: data/datetime.metainfo.xml.in:55 data/datetime.metainfo.xml.in:75
