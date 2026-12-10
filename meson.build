@@ -1,7 +1,7 @@
 project(
     'datetime',
     'vala', 'c',
-    version: '2.4.2',
+    version: '9.0.0',
     meson_version: '>= 0.58.0'
 )
 
