@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 19:06+0000\n"
+"POT-Creation-Date: 2026-12-10 19:21+0000\n"
 "PO-Revision-Date: 2026-11-28 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
@@ -23,38 +23,38 @@ msgstr "Օրացույցը բացելու համար սեղմեք մկնիկի �
 msgid "No events this day"
 msgstr "Այս օրվա համար իրադարձություններ չկան"
 
-#: src/Indicator.vala:91
+#: src/Indicator.vala:89
 msgid "Date & Time Settings…"
 msgstr "Ամսաթվի և ժամի կարգավորումներ…"
 
-#: src/Indicator.vala:130
+#: src/Indicator.vala:128
 msgid "Unable To launch Tasks"
 msgstr "Չհաջողվեց գործարկել Tasks-ը"
 
-#: src/Indicator.vala:131
+#: src/Indicator.vala:129
 msgid "The program \"io.elementary.tasks\" may not be installed"
 msgstr "Հնարավոր է՝ «io.elementary.tasks» ծրագիրը տեղադրված չէ"
 
-#: src/Indicator.vala:164
+#: src/Indicator.vala:162
 msgid "During the Day"
 msgstr "Օրվա ընթացքում"
 
-#: src/Indicator.vala:172
+#: src/Indicator.vala:170
 msgid "All Day"
 msgstr "Ամբողջ օրը"
 
-#: src/Widgets/PanelLabel.vala:89 src/Widgets/calendar/CalendarView.vala:249
+#: src/Widgets/PanelLabel.vala:89 src/Widgets/calendar/CalendarView.vala:248
 msgid "Unable To Launch Calendar"
 msgstr "Չհաջողվեց գործարկել Օրացույցը"
 
-#: src/Widgets/PanelLabel.vala:90 src/Widgets/calendar/CalendarView.vala:250
+#: src/Widgets/PanelLabel.vala:90 src/Widgets/calendar/CalendarView.vala:249
 msgid "The program \"io.elementary.calendar\" may not be installed"
 msgstr "Հնարավոր է՝ «io.elementary.calendar» ծրագիրը տեղադրված չէ"
 
 #: src/Widgets/calendar/CalendarView.vala:39
-#: src/Widgets/calendar/CalendarView.vala:139
-#: src/Widgets/calendar/CalendarView.vala:174
-#: src/Widgets/calendar/CalendarView.vala:233
+#: src/Widgets/calendar/CalendarView.vala:138
+#: src/Widgets/calendar/CalendarView.vala:173
+#: src/Widgets/calendar/CalendarView.vala:232
 msgid "%OB, %Y"
 msgstr "%OB, %Y"
 
