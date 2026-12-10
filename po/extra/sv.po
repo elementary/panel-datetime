@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 19:21+0000\n"
-"PO-Revision-Date: 2026-03-17 09:52+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-11 20:05+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
 "Language-Team: Swedish <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-datetime-extra/sv/>\n"
 "Language: sv\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/datetime.metainfo.xml.in:11
 msgid "Date & Time Indicator"
@@ -33,7 +34,7 @@ msgstr "elementary, Inc."
 
 #: data/datetime.metainfo.xml.in:35
 msgid "Minor updates:"
-msgstr ""
+msgstr "Mindre uppdateringar:"
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
 #: data/datetime.metainfo.xml.in:55 data/datetime.metainfo.xml.in:75
