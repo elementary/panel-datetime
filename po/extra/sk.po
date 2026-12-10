@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 19:06+0000\n"
+"POT-Creation-Date: 2026-12-10 19:21+0000\n"
 "PO-Revision-Date: 2022-02-05 20:44+0000\n"
 "Last-Translator: JohnDumpling <john_dumpling@protonmail.com>\n"
 "Language-Team: Slovak <https://l10n.elementary.io/projects/wingpanel/"
@@ -33,54 +33,58 @@ msgstr "Indikátor dátumu a času"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/datetime.metainfo.xml.in:35 data/datetime.metainfo.xml.in:44
-#: data/datetime.metainfo.xml.in:63 data/datetime.metainfo.xml.in:79
-msgid "Improvements:"
-msgstr "Vylepšenia:"
+#: data/datetime.metainfo.xml.in:35
+msgid "Minor updates:"
+msgstr ""
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
-#: data/datetime.metainfo.xml.in:66 data/datetime.metainfo.xml.in:81
-#: data/datetime.metainfo.xml.in:90
+#: data/datetime.metainfo.xml.in:55 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:90 data/datetime.metainfo.xml.in:99
 msgid "Updated translations"
 msgstr "Aktualizované preklady"
 
-#: data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:44 data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:72 data/datetime.metainfo.xml.in:88
+msgid "Improvements:"
+msgstr "Vylepšenia:"
+
+#: data/datetime.metainfo.xml.in:62
 msgid "New features:"
 msgstr "Nové funkcie:"
 
-#: data/datetime.metainfo.xml.in:55
+#: data/datetime.metainfo.xml.in:64
 msgid "Open Calendar on middle-click"
 msgstr "Otvorte Kalendár stlačením stredného tlačidla myši"
 
-#: data/datetime.metainfo.xml.in:56
+#: data/datetime.metainfo.xml.in:65
 msgid "Show due Tasks for the selected day"
 msgstr "Zobrazovať Úlohy s termínom rovnakým ako práve vybraný deň"
 
-#: data/datetime.metainfo.xml.in:58 data/datetime.metainfo.xml.in:73
+#: data/datetime.metainfo.xml.in:67 data/datetime.metainfo.xml.in:82
 msgid "Fixes:"
 msgstr "Opravy:"
 
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:69 data/datetime.metainfo.xml.in:84
 msgid "Update current day when opening"
 msgstr "Aktualizovať aktuálny deň pri otvorení"
 
-#: data/datetime.metainfo.xml.in:61 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:70 data/datetime.metainfo.xml.in:86
 msgid "Fix potential memory leak"
 msgstr "Opravený potenciálny únik pamäte"
 
-#: data/datetime.metainfo.xml.in:65
+#: data/datetime.metainfo.xml.in:74
 msgid "Performance improvements"
 msgstr "Vylepšenia výkonu"
 
-#: data/datetime.metainfo.xml.in:76
+#: data/datetime.metainfo.xml.in:85
 msgid "Fix disappearing dates when changing between dark and light styles"
 msgstr "Opravené miznúce dátumy po zmene medzi tmavým a svetlým štýlom"
 
-#: data/datetime.metainfo.xml.in:88
+#: data/datetime.metainfo.xml.in:97
 msgid "Add multitouch gestures"
 msgstr "Pridané viacdotykové gestá"
 
-#: data/datetime.metainfo.xml.in:89
+#: data/datetime.metainfo.xml.in:98
 msgid "Improve time zone handling"
 msgstr "Vylepšené spracovávanie časových zón"
 

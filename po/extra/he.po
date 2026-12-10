@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 19:06+0000\n"
+"POT-Creation-Date: 2026-12-10 19:21+0000\n"
 "PO-Revision-Date: 2024-07-14 09:16+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://l10n.elementary.io/projects/wingpanel/"
@@ -33,54 +33,58 @@ msgstr "מחוון התאריך והשעה"
 msgid "elementary, Inc."
 msgstr "elementary בע״מ"
 
-#: data/datetime.metainfo.xml.in:35 data/datetime.metainfo.xml.in:44
-#: data/datetime.metainfo.xml.in:63 data/datetime.metainfo.xml.in:79
-msgid "Improvements:"
-msgstr "שיפורים:"
+#: data/datetime.metainfo.xml.in:35
+msgid "Minor updates:"
+msgstr ""
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
-#: data/datetime.metainfo.xml.in:66 data/datetime.metainfo.xml.in:81
-#: data/datetime.metainfo.xml.in:90
+#: data/datetime.metainfo.xml.in:55 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:90 data/datetime.metainfo.xml.in:99
 msgid "Updated translations"
 msgstr "תרגומים עודכנו"
 
-#: data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:44 data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:72 data/datetime.metainfo.xml.in:88
+msgid "Improvements:"
+msgstr "שיפורים:"
+
+#: data/datetime.metainfo.xml.in:62
 msgid "New features:"
 msgstr "יכולות חדשות:"
 
-#: data/datetime.metainfo.xml.in:55
+#: data/datetime.metainfo.xml.in:64
 msgid "Open Calendar on middle-click"
 msgstr "פתיחת לוח השנה בלחיצה אמצעית"
 
-#: data/datetime.metainfo.xml.in:56
+#: data/datetime.metainfo.xml.in:65
 msgid "Show due Tasks for the selected day"
 msgstr "הצגת משימות שעומדות לפוג ביום הנבחר"
 
-#: data/datetime.metainfo.xml.in:58 data/datetime.metainfo.xml.in:73
+#: data/datetime.metainfo.xml.in:67 data/datetime.metainfo.xml.in:82
 msgid "Fixes:"
 msgstr "תיקונים:"
 
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:69 data/datetime.metainfo.xml.in:84
 msgid "Update current day when opening"
 msgstr "עדכון היום הנוכחי בעת הפתיחה"
 
-#: data/datetime.metainfo.xml.in:61 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:70 data/datetime.metainfo.xml.in:86
 msgid "Fix potential memory leak"
 msgstr "תיקון דליפת זיכרון אפשרית"
 
-#: data/datetime.metainfo.xml.in:65
+#: data/datetime.metainfo.xml.in:74
 msgid "Performance improvements"
 msgstr "שיפורי ביצועים"
 
-#: data/datetime.metainfo.xml.in:76
+#: data/datetime.metainfo.xml.in:85
 msgid "Fix disappearing dates when changing between dark and light styles"
 msgstr "תוקנו התאריכים שנעלמים בעת החלפה בין הסגנון הכהה לבהיר ולהיפך"
 
-#: data/datetime.metainfo.xml.in:88
+#: data/datetime.metainfo.xml.in:97
 msgid "Add multitouch gestures"
 msgstr "נוספה תמיכה במחוות מגע במספר נקודות"
 
-#: data/datetime.metainfo.xml.in:89
+#: data/datetime.metainfo.xml.in:98
 msgid "Improve time zone handling"
 msgstr "השתפרה התמיכה באזורי זמן"
 

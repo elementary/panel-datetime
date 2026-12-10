@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 19:06+0000\n"
+"POT-Creation-Date: 2026-12-10 19:21+0000\n"
 "PO-Revision-Date: 2026-01-03 13:55+0000\n"
 "Last-Translator: Bas Ernst <50556177+ErnstBas@users.noreply.github.com>\n"
 "Language-Team: Dutch <https://l10n.elementaryos.org/projects/wingpanel/"
@@ -33,56 +33,60 @@ msgstr "De datum en tijd indicator"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/datetime.metainfo.xml.in:35 data/datetime.metainfo.xml.in:44
-#: data/datetime.metainfo.xml.in:63 data/datetime.metainfo.xml.in:79
-msgid "Improvements:"
-msgstr "Verbeteringen:"
+#: data/datetime.metainfo.xml.in:35
+msgid "Minor updates:"
+msgstr ""
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
-#: data/datetime.metainfo.xml.in:66 data/datetime.metainfo.xml.in:81
-#: data/datetime.metainfo.xml.in:90
+#: data/datetime.metainfo.xml.in:55 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:90 data/datetime.metainfo.xml.in:99
 msgid "Updated translations"
 msgstr "Bijgewerkte vertalingen"
 
-#: data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:44 data/datetime.metainfo.xml.in:53
+#: data/datetime.metainfo.xml.in:72 data/datetime.metainfo.xml.in:88
+msgid "Improvements:"
+msgstr "Verbeteringen:"
+
+#: data/datetime.metainfo.xml.in:62
 msgid "New features:"
 msgstr "Nieuwe functionaliteit:"
 
-#: data/datetime.metainfo.xml.in:55
+#: data/datetime.metainfo.xml.in:64
 msgid "Open Calendar on middle-click"
 msgstr "Open kalender met middelste muisklik"
 
-#: data/datetime.metainfo.xml.in:56
+#: data/datetime.metainfo.xml.in:65
 msgid "Show due Tasks for the selected day"
 msgstr "Toon taken die afgerond moeten worden op de geselecteerde dag"
 
-#: data/datetime.metainfo.xml.in:58 data/datetime.metainfo.xml.in:73
+#: data/datetime.metainfo.xml.in:67 data/datetime.metainfo.xml.in:82
 msgid "Fixes:"
 msgstr "Reparaties:"
 
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:75
+#: data/datetime.metainfo.xml.in:69 data/datetime.metainfo.xml.in:84
 msgid "Update current day when opening"
 msgstr "De huidige dag bijwerken bij het openen"
 
-#: data/datetime.metainfo.xml.in:61 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:70 data/datetime.metainfo.xml.in:86
 msgid "Fix potential memory leak"
 msgstr "Een mogelijk geheugenlek herstellen"
 
-#: data/datetime.metainfo.xml.in:65
+#: data/datetime.metainfo.xml.in:74
 msgid "Performance improvements"
 msgstr "Prestatieverbeteringen"
 
-#: data/datetime.metainfo.xml.in:76
+#: data/datetime.metainfo.xml.in:85
 msgid "Fix disappearing dates when changing between dark and light styles"
 msgstr ""
 "Verdwijnende datums herstellen bij het wisselen tussen donkere en lichte "
 "stijlen"
 
-#: data/datetime.metainfo.xml.in:88
+#: data/datetime.metainfo.xml.in:97
 msgid "Add multitouch gestures"
 msgstr "Multitouch-gebaren toevoegen"
 
-#: data/datetime.metainfo.xml.in:89
+#: data/datetime.metainfo.xml.in:98
 msgid "Improve time zone handling"
 msgstr "De tijdszone afhandeling verbeteren"
 
