@@ -21,6 +21,6 @@ Package: io.elementary.panel.datetime
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Recommends: elementary-default-settings (>= 5.2)
-Enhances: wingpanel
+Enhances: io.elementary.wingpanel
 Description: WingPanel Date & Time Indicator
  Check current date & time and view events
