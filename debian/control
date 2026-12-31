@@ -23,4 +23,4 @@ Depends: ${misc:Depends}, ${shlibs:Depends}
 Recommends: elementary-default-settings (>= 5.2)
 Enhances: wingpanel
 Description: WingPanel Date & Time Indicator
- WingPanel Date & Time Indicator
+ Check current date & time and view events
